@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "yiEJry27LDk=",
+  "success": true,
+  "projectFilePath": "/home/balint/RiderProjects/expense-tracker-backend/expense-tracker-backend/expense-tracker-backend.csproj",
+  "expectedPackageFiles": [
+    "/home/balint/.nuget/packages/microsoft.aspnetcore.openapi/10.0.15/microsoft.aspnetcore.openapi.10.0.15.nupkg.sha512",
+    "/home/balint/.nuget/packages/microsoft.openapi/2.13.0/microsoft.openapi.2.13.0.nupkg.sha512"
+  ],
+  "logs": []
+}

@@ -1,0 +1,14 @@
+using Application.Interfaces.Repository;
+using Domain.Entities;
+
+namespace Application.UseCases.Categories;
+
+public class DeleteCategoryUseCase(ICategoryRepository repository)
+{
+    public async Task ExecuteAsync(int id)
+    {
+        if (await repository.GetCategoryById(id) is null) throw new KeyNotFoundException("Category not found");
+
+        await repository.Delete(id);
+    }
+}

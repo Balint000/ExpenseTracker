@@ -1,0 +1,7 @@
+﻿services:
+  expense-tracker-backend:
+    image: expense-tracker-backend
+    build:
+      context: .
+      dockerfile: expense-tracker-backend/Dockerfile
+
