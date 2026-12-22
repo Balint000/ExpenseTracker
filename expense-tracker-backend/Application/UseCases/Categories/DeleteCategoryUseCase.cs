@@ -1,9 +1,10 @@
 using Application.Interfaces.Repository;
+using Application.Interfaces.UseCases;
 using Domain.Entities;
 
 namespace Application.UseCases.Categories;
 
-public class DeleteCategoryUseCase(ICategoryRepository repository)
+public class DeleteCategoryUseCase(ICategoryRepository repository): IDeleteCategoryUseCase
 {
     public async Task ExecuteAsync(int id)
     {

@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "/home/balint/RiderProjects/expense-tracker-backend/Application/Application.csproj": {}
+    "/run/media/balint/Files 1TB/[02] Programming/ExpenseTracker/expense-tracker-backend/Application/Application.csproj": {}
   },
   "projects": {
-    "/home/balint/RiderProjects/expense-tracker-backend/Application/Application.csproj": {
+    "/run/media/balint/Files 1TB/[02] Programming/ExpenseTracker/expense-tracker-backend/Application/Application.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/balint/RiderProjects/expense-tracker-backend/Application/Application.csproj",
+        "projectUniqueName": "/run/media/balint/Files 1TB/[02] Programming/ExpenseTracker/expense-tracker-backend/Application/Application.csproj",
         "projectName": "Application",
-        "projectPath": "/home/balint/RiderProjects/expense-tracker-backend/Application/Application.csproj",
+        "projectPath": "/run/media/balint/Files 1TB/[02] Programming/ExpenseTracker/expense-tracker-backend/Application/Application.csproj",
         "packagesPath": "/home/balint/.nuget/packages/",
-        "outputPath": "/home/balint/RiderProjects/expense-tracker-backend/Application/obj/",
+        "outputPath": "/run/media/balint/Files 1TB/[02] Programming/ExpenseTracker/expense-tracker-backend/Application/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/home/balint/.nuget/NuGet/NuGet.Config"
@@ -28,8 +28,8 @@
             "framework": "net10.0",
             "targetAlias": "net10.0",
             "projectReferences": {
-              "/home/balint/RiderProjects/expense-tracker-backend/Domain/Domain.csproj": {
-                "projectPath": "/home/balint/RiderProjects/expense-tracker-backend/Domain/Domain.csproj"
+              "/run/media/balint/Files 1TB/[02] Programming/ExpenseTracker/expense-tracker-backend/Domain/Domain.csproj": {
+                "projectPath": "/run/media/balint/Files 1TB/[02] Programming/ExpenseTracker/expense-tracker-backend/Domain/Domain.csproj"
               }
             }
           }
@@ -344,14 +344,14 @@
         }
       }
     },
-    "/home/balint/RiderProjects/expense-tracker-backend/Domain/Domain.csproj": {
+    "/run/media/balint/Files 1TB/[02] Programming/ExpenseTracker/expense-tracker-backend/Domain/Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "/home/balint/RiderProjects/expense-tracker-backend/Domain/Domain.csproj",
+        "projectUniqueName": "/run/media/balint/Files 1TB/[02] Programming/ExpenseTracker/expense-tracker-backend/Domain/Domain.csproj",
         "projectName": "Domain",
-        "projectPath": "/home/balint/RiderProjects/expense-tracker-backend/Domain/Domain.csproj",
+        "projectPath": "/run/media/balint/Files 1TB/[02] Programming/ExpenseTracker/expense-tracker-backend/Domain/Domain.csproj",
         "packagesPath": "/home/balint/.nuget/packages/",
-        "outputPath": "/home/balint/RiderProjects/expense-tracker-backend/Domain/obj/",
+        "outputPath": "/run/media/balint/Files 1TB/[02] Programming/ExpenseTracker/expense-tracker-backend/Domain/obj/",
         "projectStyle": "PackageReference",
         "configFilePaths": [
           "/home/balint/.nuget/NuGet/NuGet.Config"

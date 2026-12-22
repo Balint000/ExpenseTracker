@@ -1,11 +1,12 @@
 using Application.Interfaces.Repository;
+using Application.Interfaces.UseCases;
 using Domain.Entities;
 
 namespace Application.UseCases.Categories;
 
-public class CreateCategoryUseCase(ICategoryRepository repository)
+public class CreateCategoryUseCase(ICategoryRepository repository): ICreateCategoryUseCase
 {
-    public async Task<Category> ExecuteAsync(string name, string? description = "")
+    public async Task<Category> ExecuteAsync(string name, string? description = null)
     {
         if (string.IsNullOrWhiteSpace(name)) throw new ArgumentException(nameof(name));
 

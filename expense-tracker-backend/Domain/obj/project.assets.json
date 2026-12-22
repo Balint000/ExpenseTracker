@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "/home/balint/RiderProjects/expense-tracker-backend/Domain/Domain.csproj",
+      "projectUniqueName": "/run/media/balint/Files 1TB/[02] Programming/ExpenseTracker/expense-tracker-backend/Domain/Domain.csproj",
       "projectName": "Domain",
-      "projectPath": "/home/balint/RiderProjects/expense-tracker-backend/Domain/Domain.csproj",
+      "projectPath": "/run/media/balint/Files 1TB/[02] Programming/ExpenseTracker/expense-tracker-backend/Domain/Domain.csproj",
       "packagesPath": "/home/balint/.nuget/packages/",
-      "outputPath": "/home/balint/RiderProjects/expense-tracker-backend/Domain/obj/",
+      "outputPath": "/run/media/balint/Files 1TB/[02] Programming/ExpenseTracker/expense-tracker-backend/Domain/obj/",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "/home/balint/.nuget/NuGet/NuGet.Config"
